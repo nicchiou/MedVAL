@@ -64,3 +64,10 @@ logs/
 temp/
 agents/
 temp.csv
+
+# Per-model / per-subset run configs (local only); keep the base configs tracked
+configs/*.yaml
+!configs/medval_rubric.yaml
+!configs/safety_rubric.yaml
+!configs/test.yaml
+!configs/train.yaml
